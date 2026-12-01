@@ -11,7 +11,7 @@
     "@ag-ui/client": "1.0.5",
     "@copilotkit/agentcore-runner": "1.89.0",
     "@copilotkit/runtime": "1.89.0",
-    "@hono/node-server": "^1.19.15",
+    "@hono/node-server": "^2.1.6",
     "hono": "^4.13.18"
   },
   "devDependencies": {
