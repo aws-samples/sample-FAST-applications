@@ -37,7 +37,7 @@
   },
   "overrides": {
     "flatted": ">=3.4.2",
-    "fast-xml-parser": ">=5.5.9",
+    "fast-xml-parser": ">=5.12.1",
     "express-rate-limit": ">=8.6.1"
   },
   "devDependencies": {
