@@ -51,7 +51,7 @@
     "@vitejs/plugin-react": "^6.0.2",
     "eslint": "^10.2.0",
     "fast-check": "^4.5.3",
-    "jsdom": "^23.0.1",
+    "jsdom": "^31.3.0",
     "prettier": "^3.8.1",
     "shadcn": "^3.0.0",
     "tailwindcss": "^4",
